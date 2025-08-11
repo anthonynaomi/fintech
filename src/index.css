@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Playwrite+AU+QLD:wght@100..400&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+body {
+  font-family: 'poppins', sans-serif;
+}
+
+.bubble {
+  position: absolute;
+  background-color: skyblue;
+  opacity: 0.3;
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Customize size and position of each bubble */
+.bubble1 {
+  width: 240px;
+  height: 240px;
+  top: 40px;
+  left: 40px;
+}
+
+.bubble2 {
+  width: 130px;
+  height: 130px;
+  top: 30%;
+  right: 60px;
+  animation-delay: 0.1s;
+}
+
+.bubble3 {
+  width: 90px;
+  height: 90px;
+  bottom: 40px;
+  left: 30%;
+  animation-delay: 0.1s;
+}
+
+.bubble4 {
+  width: 160px;
+  height: 160px;
+  bottom: 0;
+  right: 0;
+  animation-delay: 0.7s;
+}
+
+.bubble5 {
+  width: 200px;
+  height: 200px;
+  top: 20%;
+  left: 50%;
+  animation-delay: 1.2s;
+}
+
+.bubble6 {
+  width: 180px;
+  height: 180px;
+  top: 60%;
+  right: 20%;
+  animation-delay: 0.9s;
+}
+
+.bubble7 {
+  width: 150px;
+  height: 150px;
+  bottom: 30%;
+  left: 40%;
+  animation-delay: 1.5s;
+}
+
+.bubble8 {
+  width: 120px;
+  height: 120px;
+  top: 70%;
+  right: 30%;
+  animation-delay: 1.8s;
+}
+
+.bubble9 {
+  width: 110px;
+  height: 110px;
+  bottom: 20%;
+  left: 20%;
+  animation-delay: 2.1s;
+}
+
+.bubble10 {
+  width: 140px;
+  height: 140px;
+  top: 50%;
+  right: 40%;
+  animation-delay: 2.4s;
+}
+
+.bubble11 {
+  width: 160px;
+  height: 160px;
+  bottom: 10%;
+  left: 10%;
+  animation-delay: 2.7s;
+}
+
+/* Float animation */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
