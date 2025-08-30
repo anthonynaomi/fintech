@@ -25,8 +25,6 @@ root.render(
             <Route path="/login" element={<Login />} />
             <Route path="/create" element={<Create />} />
             <Route path="/account" element={<Account />} />
-
-            {/* Add more routes as needed */}
         </Routes>
     
     

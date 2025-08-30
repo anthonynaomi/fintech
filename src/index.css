@@ -7,7 +7,7 @@ body {
 
 .bubble {
   position: absolute;
-  background-color: skyblue;
+  background-color: purple;
   opacity: 0.3;
   border-radius: 50%;
   animation: float 6s ease-in-out infinite;

@@ -4,7 +4,7 @@ import Bubbles from "../components/bubbles";
 
 const About = () => {
   return (
-    <div className="bg-sky-700 min-h-screen text-white relative">
+    <div className="bg-purple-300 min-h-screen text-white relative">
       <Navbar />
       <Bubbles />
 
@@ -14,7 +14,7 @@ const About = () => {
           Multipay is dedicated to providing a seamless payment experience across the globe. Our platform allows users to send and receive money in various currencies, ensuring flexibility and security in every transaction.
         </p>
 
-        <button className="bg-sky-900 w-36 text-white px-6 py-3 rounded-md font-semibold hover:bg-sky-950 transition-all">
+        <button className="bg-purple-900 w-36 text-white px-6 py-3 rounded-md font-semibold hover:bg-sky-950 transition-all">
           Learn More
         </button>
 

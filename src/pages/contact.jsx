@@ -4,7 +4,7 @@ import Bubbles from "../components/bubbles";
 
 const Contact = () => {
   return (
-    <div className="bg-sky-700 min-h-screen text-white relative">
+    <div className="bg-purple-300 min-h-screen text-white relative">
       <Navbar />
       <Bubbles />
 
@@ -48,7 +48,7 @@ const Contact = () => {
             ></textarea>
           </div>
 
-          <button type="submit" className="bg-sky-900 w-full text-white px-6 py-3 rounded-md font-semibold hover:bg-sky-950 transition-all">
+          <button type="submit" className="bg-purple-900 w-full text-white px-6 py-3 rounded-md font-semibold hover:bg-sky-950 transition-all">
             Send Message
           </button>
         </form>
